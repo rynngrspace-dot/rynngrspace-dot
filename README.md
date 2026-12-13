@@ -1,8 +1,8 @@
-# Riyan Nugraha
+# Hi there!
  
-Full-stack web developer from Indonesia.
+I build things for the web, from the first sketch to the final deploy.
  
-I enjoy taking an idea from a rough sketch to something people can actually use. I like code that's still easy to read months later, interfaces that feel fast, and backends that don't surprise anyone.
+I like code that's still easy to read months later, interfaces that feel fast, and backends that don't surprise anyone.
  
 <br>
  
@@ -25,9 +25,5 @@ I enjoy taking an idea from a rough sketch to something people can actually use.
  
 <br>
  
-## Get in touch
- 
-I'm open to full-time roles and freelance projects.
- 
-[Portfolio](https://riyannugraha.vercel.app) · [GitHub](https://github.com/rynngrspace-dot) · [LinkedIn](https://linkedin.com/in/riyannugraha11) · [Email](mailto:riyannugraha0211@gmail.com)
+[website](https://riyannugraha.vercel.app) - [github](https://github.com/rynngrspace-dot) - [linkedin](https://linkedin.com/in/riyannugraha11) - [email](mailto:riyannugraha0211@gmail.com)
  
