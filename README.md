@@ -1,4 +1,4 @@
-# Hi there
+# Hi there!
 
 Just someone who loves making good things.
 
@@ -24,5 +24,8 @@ Most of my time goes into web apps: shaping an idea, building it, and polishing 
 - Build pages that are responsive and accessible.
 
 <br>
+
+> **Got an idea? Let's build it.**\
+> I'm open to new projects and freelance work.
 
 [website](https://riyannugraha.vercel.app) - [github](https://github.com/rynngrspace-dot) - [linkedin](https://linkedin.com/in/riyannugraha11) - [email](mailto:riyannugraha0211@gmail.com)
