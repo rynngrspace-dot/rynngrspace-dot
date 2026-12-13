@@ -1,64 +1,24 @@
-<h1 align="center">Hi there! 👋</h1>
+# Hi, I'm Riyan
 
-<p align="center">
-  <em>Crafting clean, scalable web applications with precision and modern technology.</em><br>
-  Based in 🇮🇩 Indonesia · Driven by curiosity, coffee, and clean architecture.
-</p>
+Full-stack web developer based in Indonesia. I focus on building maintainable web applications, clean user interfaces, and reliable backend systems.
 
-<p align="center">
-  <a href="https://linkedin.com" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+- **LinkedIn:** [linkedin.com/in/riyannugraha11](https://linkedin.com/in/riyannugraha11)
+- **Email:** [riyannugraha0211@example.com](mailto:riyannugraha0211@example.com)
+- **Status:** Open to full-time roles and freelance projects
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
-<p align="center">
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="45" height="45" />
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="45" height="45" />
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="45" height="45" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="45" height="45" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg" alt="Laravel" width="45" height="45" />
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="45" height="45" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45" />
-  &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="45" height="45" />
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="45" height="45" />
-</p>
+- **Languages:** TypeScript, JavaScript, Python, PHP
+- **Frontend:** React, Next.js
+- **Backend:** Laravel, Node.js
+- **Databases:** PostgreSQL, MySQL, MongoDB
 
 ---
 
-### 🌌 Beyond the Code
+### Focus Areas
 
-- 🔭 **Building:** High-performance web architectures that seamlessly scale.
-- 🌱 **Refining:** Distributed backend systems and clean, typed interfaces.
-- 💬 **Let's Talk About:** Modern web ecosystems, system architecture, or performance.
-- ☕ **The Reality:** Turning complex business logic into simple solutions.
-
----
-
-### 💡 Featured Highlights
-
-- ⚡ **Full-Stack Development:** End-to-end web apps built with Next.js, Laravel, and modern databases.
-- 🎨 **Clean UI & UX:** Crafting responsive, accessible, and intuitive user interfaces.
-- ⚙️ **Backend Architecture:** Designing fast APIs and efficient schema structures.
-
----
-
-<p align="center">
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/🚀_Status-Looking_for_Great_Opportunities_&_Cool_Projects-00C853?style=for-the-badge&logoColor=white" alt="Status: Looking for Opportunities" />
-  </a>
-</p>
+- **Full-Stack Web Applications:** Building end-to-end products using Next.js and Laravel with strict typing and clean architecture.
+- **Frontend Engineering:** Developing responsive, accessible, and fast user interfaces.
+- **API & Database Design:** Structuring relational and document schemas alongside efficient REST/API endpoints.
